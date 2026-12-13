@@ -15,7 +15,7 @@ file that triggers an update.
 - **The binary must report the new number BEFORE the lever moves.** A device
   that downloads an image still reporting the old version re-downloads it on
   every boot, forever. Promote the bins first, move the lever last.
-- `version.txt` and `version-walkie.txt` are both at **4** (R4, 2026-11-07).
+- `version.txt` and `version-walkie.txt` are both at **5** (R5, 2026-12-13).
   Sam decides the moment updates go out.
 
 ## Slots
